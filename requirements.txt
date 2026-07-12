@@ -1,0 +1,8 @@
+opencv-python
+mediapipe==0.10.13
+pyaudio
+numpy
+scipy
+reportlab
+scikit-learn
+matplotlib

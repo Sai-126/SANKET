@@ -1,0 +1,13 @@
+sanket_env/
+*.task
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+.env
+*.log
+reports/
+*.mp4
+*.wav
+*.mp3
+.vscode/
